@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brawllaunchchannel22.github.io/earthwatch/sitemap.xml
